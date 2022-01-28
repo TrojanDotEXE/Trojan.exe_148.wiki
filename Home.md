@@ -1,1 +1,1 @@
-https://github.com/TrojanDotEXE/FTC-Trojan.exe.wiki.git
+https://github.com/TrojanDotEXE/FTC-Trojan.exe/wiki
